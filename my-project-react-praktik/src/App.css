@@ -1,0 +1,159 @@
+/* --- Global Styling --- */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f4f8; /* Latar belakang abu-abu muda */
+    padding: 20px;
+    margin: 0;
+}
+
+.main-container {
+    max-width: 800px;
+    margin: 20px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e0e7ff;
+}
+
+h1 {
+    text-align: center;
+    color: #1a202c;
+    margin-bottom: 5px;
+}
+
+p {
+    text-align: center;
+    color: #4a5568;
+    margin-bottom: 25px;
+}
+
+h3 {
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    color: #2b6cb0;
+}
+
+hr {
+    border: none;
+    border-top: 1px dashed #cbd5e0;
+    margin: 30px 0;
+}
+
+/* --- Styling Form Input (RegistrationForm.jsx) --- */
+.form-container {
+    padding: 20px;
+    border: 1px solid #b3c7e6;
+    border-radius: 8px;
+    background-color: #f7fafc;
+}
+
+.form-container label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #4a5568;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 2px;
+    margin-bottom: 15px;
+    border: 1px solid #a0aec0;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.form-container input:focus {
+    border-color: #4299e1;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.5);
+}
+
+.form-container button {
+    background-color: #4299e1; /* Warna biru cerah */
+    color: white;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+.form-container button:hover {
+    background-color: #3182ce;
+}
+
+.success-msg {
+    color: #38a169; /* Hijau */
+    font-weight: bold;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #f0fff4;
+    border: 1px solid #9ae6b4;
+    border-radius: 4px;
+}
+
+.error-msg {
+    color: #e53e3e; /* Merah */
+    font-weight: bold;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #fff5f5;
+    border: 1px solid #feb2b2;
+    border-radius: 4px;
+}
+
+/* --- Styling Data List (DataList.jsx) --- */
+.data-list-container {
+    padding: 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.data-item {
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #ebf8ff;
+    border-radius: 6px;
+    background-color: #f7f9fb;
+    transition: background-color 0.2s;
+}
+
+.data-item:hover {
+    background-color: #eaf3fb;
+}
+
+.data-item h4 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: #2c5282;
+}
+
+.data-item p {
+    text-align: left;
+    margin: 3px 0;
+    color: #4a5568;
+}
+
+.data-item .timestamp {
+    font-size: 0.75em;
+    color: #718096;
+    margin-top: 8px;
+    text-align: left;
+}
+
+.loading-state, .empty-state {
+    text-align: center;
+    padding: 20px;
+    background: #edf2f7;
+    color: #4a5568;
+    border-radius: 8px;
+    border: 1px dashed #cbd5e0;
+}
